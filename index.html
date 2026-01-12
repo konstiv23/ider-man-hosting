@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Ider-man</title>
+        <meta
+            name="description"
+            content="Help Spidey collect antiquated cameras to fix a hole in his soul"
+        />
+        <meta
+            property="og:image"
+            content="https://konstiv23.github.io/ider-man-hosting/ider-man_cover_1080p.jpg"
+        />
+        <meta property="og:title" content="Ider-man" />
+        <meta
+            property="og:description"
+            content="Help Spidey collect antiquated cameras to fix a hole in his soul"
+        />
+        <meta
+            property="og:url"
+            content="https://konstiv23.github.io/ider-man-hosting/"
+        />
+        <meta property="og:type" content="game" />
+
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Ider-man" />
+        <meta
+            name="twitter:description"
+            content="Help Spidey collect antiquated cameras to fix a hole in his soul"
+        />
+        <meta
+            name="twitter:image"
+            content="https://konstiv23.github.io/ider-man-hosting/ider-man_cover_1080p.jpg"
+        />
+      <script type="module" crossorigin src="/ider-man-hosting/assets/index-CHVLmzx2.js"></script>
+      <link rel="stylesheet" crossorigin href="/ider-man-hosting/assets/index-CSoWnyZQ.css">
+    </head>
+    <body>
+        <canvas id="three-canvas"></canvas>
+
+        <div id="spinner-wrapper">
+            <div id="spinner"></div>
+        </div>
+
+        <div id="debug-osd"></div>
+
+        <div id="score">
+            <img src="./camera_icon_512.webp" alt="collectables icon" /><span
+                id="score-value"
+                >0</span
+            >
+        </div>
+
+        <dialog id="level-select-dialog">
+            <div id="level-select-content">
+                <div id="level-select-buttons"></div>
+                <div id="footer">
+                    © 2026 Konstantin Ivanov - konstiv23 at gmail<br />
+                    <a href="license.md">open-source licenses</a> -
+                    <span id="version-number">v0.1.0</span><br />
+                    <details id="asset-credits">
+                        <summary>asset credits</summary>
+                        <ul>
+                            <li>
+                                Spider-Man model by WackyDemonFire
+                                (sketchfab.com), License: CC Attribution
+                            </li>
+                            <li>
+                                1990s Low Poly Camera model by elomation
+                                (sketchfab.com), License: CC Attribution
+                            </li>
+                            <li>
+                                CollectCoin.wav by bradwesson --
+                                https://freesound.org/s/135936/ -- License:
+                                Attribution NonCommercial 4.0, based on
+                                BelgiqueBellPhone.mp3 by acclivity --
+                                https://freesound.org/s/26373/ -- License:
+                                Attribution NonCommercial 4.0
+                            </li>
+                            <li>
+                                muted_thud_1.wav by farbin --
+                                https://freesound.org/s/36790/ -- License:
+                                Sampling+
+                            </li>
+                        </ul>
+                    </details>
+                </div>
+            </div>
+        </dialog>
+
+        <dialog id="controls-dialog">
+            <div id="controls-dialog-content">
+                <h2>Controls</h2>
+                <img src="./tutorial_750p.jpg" alt="controls explanation" />
+                <button id="controls-dialog-ok-button">OK</button>
+            </div>
+        </dialog>
+
+        <dialog id="level-completed-dialog">
+            <div id="level-completed-content">
+                <h2>Level Completed</h2>
+                <button id="level-completed-ok-button">OK</button>
+            </div>
+        </dialog>
+
+        <dialog id="game-over-dialog">
+            <div id="game-over-dialog-content">
+                <h2>Game Over</h2>
+                <div id="game-over-score">
+                    <img
+                        src="./camera_icon_512.webp"
+                        alt="collectables icon"
+                    /><span id="game-over-score-value">0</span>
+                </div>
+                <button id="again-button">Again</button>
+                <button id="game-over-select-level">Select Level</button>
+            </div>
+        </dialog>
+
+    </body>
+</html>
